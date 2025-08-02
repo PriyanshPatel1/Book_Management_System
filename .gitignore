@@ -1,0 +1,31 @@
+# Build and VS folders
+bin/
+obj/
+.vs/
+TestResults/
+
+# User-specific files
+*.user
+*.suo
+
+# Rider settings
+.idea/
+
+# ASP.NET Core secrets
+appsettings.json
+appsettings.Development.json
+secrets.json
+
+# Logs
+*.log
+
+# Local DBs
+*.db
+*.sqlite
+
+# Certificates
+*.pfx
+*.key
+
+# Environment variables
+.env
